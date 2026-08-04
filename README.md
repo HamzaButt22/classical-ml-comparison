@@ -1,1 +1,35 @@
 # classical-ml-comparison
+
+A predictive machine learning repository exploring classical supervised learning classification and regression algorithms using Scikit-Learn.
+
+## 📅 Project Version History
+- **Week 4**
+   - [Day 1 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/ae42c84567e86a00feef3a86685cecf409da04e1/model_comparison.ipynb) — Built ordinary least squares Linear Regression pipelines to extract continuous structural weight coefficients.
+   - [Day 2 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/55992f5c6d5654b2d122c8ace781bbc8a9da5453/model_comparison.ipynb) — Engineered binary classification label vectors and trained Logistic Regression log-odds models.
+
+---
+
+## Week 4
+
+### Day 1 Milestone
+- Initialized local workspace tracking environments for Project #2 (Classical ML Comparison).
+- Developed a multivariate Linear Regression pipeline mapping independent spatial features against property market evaluations.
+- Extracted explicit structural weight coefficients to mathematically interpret variable impacts.
+
+#### Features Built Day 1
+- Read clean data assets dynamically across project repository boundaries via relative path descriptors.
+- Configured a protective parsing filter dropping incomplete entries via `.dropna(subset=[])` structures.
+- Structured multivariate continuous predictor arrays ($X$) and isolated target dependent arrays ($y$).
+- Instantiated and fitted an OLS estimator using Scikit-Learn's `LinearRegression().fit()` mechanics.
+- Extracted exact mathematical intercepts and continuous variable slopes via `.intercept_` and `.coef_` tracking attributes.
+
+### Day 2 Milestone
+- Engineered a binary classification pipeline to group property records into discrete luxury and standard valuation categories.
+- Modeled structural class distributions using a sigmoid log-odds curve across independent continuous predictors.
+- Generated sample predictions on data matrices to verify binary classification routing mechanics.
+
+#### Features Built Day 2
+- Developed structural threshold target labels ($y_{class}$) using boolean masks and memory type-casting (`.astype(int)`).
+- Generated cohort frequency summaries via `.value_counts()` to isolate a balanced split of 7,837 standard and 5,743 premium targets.
+- Instantiated and trained an iterative binary classifier using Scikit-Learn's `LogisticRegression(max_iter=1000).fit()`.
+- Compiled array prediction vectors using the native `.predict()` extraction method, mapping binary categorical outcomes.
