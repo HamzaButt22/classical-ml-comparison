@@ -7,6 +7,8 @@ A predictive machine learning repository exploring classical supervised learning
    - [Day 1 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/ae42c84567e86a00feef3a86685cecf409da04e1/model_comparison.ipynb) — Built ordinary least squares Linear Regression pipelines to extract continuous structural weight coefficients.
    - [Day 2 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/55992f5c6d5654b2d122c8ace781bbc8a9da5453/model_comparison.ipynb) — Engineered binary classification label vectors and trained Logistic Regression log-odds models.
    - [Day 3 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/103494a09269f51f1e1997d59ea718934e0615b3/model_comparison.ipynb) — Built cross-validation partitioning routines and compiled standard classification performance metrics.
+   - [Day 4 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/d9f6aaae43d31e70100c349e5a06e08986901f37/model_comparison.ipynb) — Trained a non-linear Decision Tree classifier to compare performance metrics against the linear logistic baseline.
+
 
 ---
 
@@ -45,3 +47,14 @@ A predictive machine learning repository exploring classical supervised learning
 - Enforced statistical repeatability across array distributions by anchoring split matrices with a fixed `random_state=42` seed parameter.
 - Deployed a data validation pipeline executing `.fit()` strictly on training subsets and extracting predictions via `.predict()` on hidden test rows.
 - Generated comprehensive terminal performance audits displaying explicit class Confusion Matrices and multi-variable metric outputs via `classification_report()`.
+
+### Day 4 Milestone
+- Developed a non-linear Decision Tree classification pipeline on the identical train/test data partitions.
+- Configured architectural regularization boundaries on the tree model to prevent high-variance overfitting.
+- Compiled an analytical performance comparison auditing accuracy, precision, and recall vectors across both models.
+
+#### Features Built Day 4
+- Instantiated a non-linear tree-based estimator using Scikit-Learn's `DecisionTreeClassifier()`.
+- Implemented explicit hyperparameter pruning by enforcing a strict constraint parameter (`max_depth=5`) to limit node splitting depth.
+- Fitted the tree logic model on historical training vectors and extracted prediction targets on hidden test subsets via `.predict()`.
+- Evaluated non-linear diagnostic scores side-by-side against the initial Day 2 linear baseline via `classification_report()`.
