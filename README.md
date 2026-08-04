@@ -1,104 +1,193 @@
-# classical-ml-comparison
+<div align="center">
 
-A predictive machine learning repository exploring classical supervised learning classification and regression algorithms using Scikit-Learn.
+<img src="./assets/banner.svg" width="100%"/>
 
-## 📅 Project Version History
-- **Week 4**
-   - [Day 1 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/ae42c84567e86a00feef3a86685cecf409da04e1/model_comparison.ipynb) — Built ordinary least squares Linear Regression pipelines to extract continuous structural weight coefficients.
-   - [Day 2 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/55992f5c6d5654b2d122c8ace781bbc8a9da5453/model_comparison.ipynb) — Engineered binary classification label vectors and trained Logistic Regression log-odds models.
-   - [Day 3 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/103494a09269f51f1e1997d59ea718934e0615b3/model_comparison.ipynb) — Built cross-validation partitioning routines and compiled standard classification performance metrics.
-   - [Day 4 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/d9f6aaae43d31e70100c349e5a06e08986901f37/model_comparison.ipynb) — Trained a non-linear Decision Tree classifier to compare performance metrics against the linear logistic baseline.
-   - [Day 5 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/f6c8e510db27ae756b45d3fcbe45cb9c04f23b94/model_comparison.ipynb) — Consolidated structural machine learning metrics, authored comprehensive model tradeoff notes, and finalized repository deployment.
+<br><br>
 
+<img src="./assets/chips.svg" height="52"/>
 
----
+</div>
 
-## Week 4
+## What this is
 
-### Day 1 Milestone
-- Initialized local workspace tracking environments for Project #2 (Classical ML Comparison).
-- Developed a multivariate Linear Regression pipeline mapping independent spatial features against property market evaluations.
-- Extracted explicit structural weight coefficients to mathematically interpret variable impacts.
+Three classical models — linear regression, logistic regression, and a decision tree — trained on
+the same Melbourne housing data from the [`eda-data-pipeline`](https://github.com/HamzaButt22/eda-data-pipeline)
+project, evaluated on the same train/test split, so the comparison is actually fair.
 
-#### Features Built Day 1
-- Read clean data assets dynamically across project repository boundaries via relative path descriptors.
-- Configured a protective parsing filter dropping incomplete entries via `.dropna(subset=[])` structures.
-- Structured multivariate continuous predictor arrays ($X$) and isolated target dependent arrays ($y$).
-- Instantiated and fitted an OLS estimator using Scikit-Learn's `LinearRegression().fit()` mechanics.
-- Extracted exact mathematical intercepts and continuous variable slopes via `.intercept_` and `.coef_` tracking attributes.
+This is Week 4 of the same internship as
+[`student-management-system`](https://github.com/HamzaButt22/student-management-system) and
+[`eda-data-pipeline`](https://github.com/HamzaButt22/eda-data-pipeline). Same format as both: every
+day below is **what I was solving for → what I chose → what I didn't choose, and why not.**
 
-### Day 2 Milestone
-- Engineered a binary classification pipeline to group property records into discrete luxury and standard valuation categories.
-- Modeled structural class distributions using a sigmoid log-odds curve across independent continuous predictors.
-- Generated sample predictions on data matrices to verify binary classification routing mechanics.
+<br>
 
-#### Features Built Day 2
-- Developed structural threshold target labels ($y_{class}$) using boolean masks and memory type-casting (`.astype(int)`).
-- Generated cohort frequency summaries via `.value_counts()` to isolate a balanced split of 7,837 standard and 5,743 premium targets.
-- Instantiated and trained an iterative binary classifier using Scikit-Learn's `LogisticRegression(max_iter=1000).fit()`.
-- Compiled array prediction vectors using the native `.predict()` extraction method, mapping binary categorical outcomes.
+## Run it
 
-### Day 3 Milestone
-- Implemented a rigorous train/test split framework to eliminate data leakage and ensure model generalizability.
-- Conducted a comprehensive diagnostic performance evaluation of the Logistic Regression classifier on unseen validation sets.
-- Compiled mathematical classification reports measuring the model's structural precision, recall, and decision boundaries.
+```bash
+git clone https://github.com/HamzaButt22/classical-ml-comparison.git
+cd classical-ml-comparison
+pip install pandas numpy scikit-learn jupyter
+jupyter notebook model_comparison.ipynb
+```
 
-#### Features Built Day 3
-- Partitioned dataset features dynamically into 80% training arrays and 20% isolated validation testing arrays using Scikit-Learn's `train_test_split()`.
-- Enforced statistical repeatability across array distributions by anchoring split matrices with a fixed `random_state=42` seed parameter.
-- Deployed a data validation pipeline executing `.fit()` strictly on training subsets and extracting predictions via `.predict()` on hidden test rows.
-- Generated comprehensive terminal performance audits displaying explicit class Confusion Matrices and multi-variable metric outputs via `classification_report()`.
+Place `melb_data.csv` in the same folder as the notebook before running — Day 1's `pd.read_csv()`
+uses a relative path, so this runs on any machine, not just the one it was written on.
 
-### Day 4 Milestone
-- Developed a non-linear Decision Tree classification pipeline on the identical train/test data partitions.
-- Configured architectural regularization boundaries on the tree model to prevent high-variance overfitting.
-- Compiled an analytical performance comparison auditing accuracy, precision, and recall vectors across both models.
+<br>
 
-#### Features Built Day 4
-- Instantiated a non-linear tree-based estimator using Scikit-Learn's `DecisionTreeClassifier()`.
-- Implemented explicit hyperparameter pruning by enforcing a strict constraint parameter (`max_depth=5`) to limit node splitting depth.
-- Fitted the tree logic model on historical training vectors and extracted prediction targets on hidden test subsets via `.predict()`.
-- Evaluated non-linear diagnostic scores side-by-side against the initial Day 2 linear baseline via `classification_report()`.
+<div align="center"><img src="./assets/divider.svg" width="100%"/></div>
 
-### Day 5 Milestone
-- Compiled the comprehensive core supervised learning model performance evaluation report.
-- Documented architectural tradeoffs analyzing algorithmic bias, variance, and high-dimensional limits.
-- Validated code architectures, verified markdown summaries, and executed final repository deployment steps.
+## How it grew
 
-#### Features Built Day 5
-- Formulated an enterprise-grade supervised learning report isolating primary performance multipliers.
-- Authored machine learning tradeoff matrices evaluating linear decision boundaries against non-linear node flows.
-- Consolidated structural codebase parameters to ensure project environment reproducibility.
+```mermaid
+flowchart LR
+    A["Day 1<br/>linear regression"] --> B["Day 2<br/>logistic regression"]
+    B --> C["Day 3<br/>train/test split + eval"]
+    C --> D["Day 4<br/>decision tree"]
+    D --> E["Day 5<br/>comparison report"]
+```
 
----
+<br>
 
-## 📈 Supervised Machine Learning Evaluation Report
+## Notebook, day by day
 
-### 📌 Algorithmic Core Findings & Tradeoffs
-1. **Logistic Regression Blueprint:** This architecture is exceptionally fast to train and offers clear generalizability due to its simple structural parameters. However, it displays a higher risk of underfitting (high bias) on complex datasets because it forces a strict, rigid linear decision boundary line across data columns.
-2. **Decision Tree Blueprint:** This approach captures complex, non-linear feature split criteria and geometric data shapes smoothly. It achieves higher baseline testing accuracy and precision by parsing features into hierarchical multi-tier flowchart node selections. However, it carries a high risk of variance overfitting if parameters like `max_depth` are left unconstrained.
-3. **The Value Multipliers:** Across both pipelines, the spatial feature layout attributes `Rooms` and `Bathroom` consistently stood out as the absolute strongest operational predictors for property value tracking and metric target group classifications.
+| Day | Snapshot | What changed |
+|---|---|---|
+| 1 | [view code](https://github.com/HamzaButt22/classical-ml-comparison/blob/ae42c84567e86a00feef3a86685cecf409da04e1/model_comparison.ipynb) | linear regression on Price |
+| 2 | [view code](https://github.com/HamzaButt22/classical-ml-comparison/blob/55992f5c6d5654b2d122c8ace781bbc8a9da5453/model_comparison.ipynb) | binary target + logistic regression |
+| 3 | [view code](https://github.com/HamzaButt22/classical-ml-comparison/blob/103494a09269f51f1e1997d59ea718934e0615b3/model_comparison.ipynb) | train/test split, confusion matrix, classification report |
+| 4 | [view code](https://github.com/HamzaButt22/classical-ml-comparison/blob/d9f6aaae43d31e70100c349e5a06e08986901f37/model_comparison.ipynb) | decision tree, same split |
+| 5 | [view code](https://github.com/HamzaButt22/classical-ml-comparison/blob/f6c8e510db27ae756b45d3fcbe45cb9c04f23b94/model_comparison.ipynb) | comparison report |
 
----
+<br>
 
-## 📐 Enterprise Model Architecture Scale Decisions
+## The decision log
 
-### 1. Strategic Linear Framework vs. Tree-Based Non-Linear Routing
-Linear approaches focus entirely on processing weighted aggregations down continuous mathematical functions. While optimal for clean, standard distributions, they break down when variables display complex interactions (e.g., land size scaling prices exponentially only within specific target distances). Non-linear Tree architectures bypass these rigid constraints by setting up localized conditional boundaries, allowing the algorithm to split groups cleanly across non-linear variations.
+<details>
+<summary><b>Day 1 — Three plain numeric features, kept fixed all week</b></summary>
+<br>
 
-### 2. Implementation of Architectural Regularization
-To ensure the Decision Tree generalized cleanly to unseen validation data rather than memorizing the training subset patterns, structural hyperparameter regularization was enforced. By bounding the split system with a explicit depth ceiling (`max_depth=5`), the model is blocked from generating hyper-specific, micro-node branches. This drops high-variance noise, keeps the tree footprint lean, and prevents classic model overfitting.
+**Solving for:** a first regression model predicting house price.
 
----
+**Decision:**
+```python
+df = df.dropna(subset=['Rooms', 'Bathroom', 'Landsize'])
+X = df[['Rooms', 'Bathroom', 'Landsize']]
+y = df['Price']
+```
 
-## How to Run the Script
-1. Ensure Python 3 or Anaconda is installed on your workstation.
-2. Ensure you have the required dependency packages installed inside your active environment:
-   ```bash
-   pip install numpy pandas scikit-learn
-   ```
-3. Open your terminal in this directory.
-4. Launch the project notebook workspace:
-   ```bash
-   jupyter notebook model_comparison.ipynb
-   ```
+Only three simple numeric columns, and `dropna` scoped to just those three — not the whole
+DataFrame. Dropping on the full frame would throw away rows that are perfectly usable for this
+model just because some *other*, unused column happened to be missing.
+
+**Why the same three features stay fixed through Day 4 too:** every later model in this notebook
+trains on this exact same `X`. That's deliberate, not a missed opportunity to add more features —
+if the feature set changed between models, a difference in performance could be the features, not
+the model. Keeping it fixed means the only thing that changes day to day is the algorithm, which is
+the actual point of a model *comparison*.
+
+**One fix made after the fact:** `read_csv` originally pointed at an absolute local path, which
+meant the notebook only ran on the machine it was written on. Switched to a relative path so
+cloning this repo and running it actually works — the kind of thing that's easy to miss until
+someone else (or a future you, on a different machine) tries to run it.
+
+</details>
+
+<details>
+<summary><b>Day 2 — A threshold turns regression into classification, and evaluation waits</b></summary>
+<br>
+
+**Solving for:** practicing logistic regression, which needs a binary target, not a continuous
+price.
+
+**Decision:**
+```python
+y_class = (df['Price'] > 1000000).astype(int)
+logistic_model.fit(X, y_class)
+predictions = logistic_model.predict(X)
+```
+
+A fixed price cutoff turns the regression problem from Day 1 into a classification problem. Worth
+being able to explain *why 1,000,000* specifically if asked — that's a real modeling decision, not
+just a round number, and it's the kind of thing worth writing down at the time rather than
+reconstructing later.
+
+**Why there's no evaluation yet:** this fits and predicts on the same data it trained on, which
+isn't a real evaluation — a model can look perfect just by memorizing what it already saw. That's
+not an oversight here; proper evaluation is Day 3's job, on purpose, once a train/test split
+exists to make the check honest.
+
+</details>
+
+<details>
+<summary><b>Day 3 — A fixed random seed is what makes Day 4 a fair fight</b></summary>
+<br>
+
+**Solving for:** an honest evaluation of the Day 2 model, and comparing metrics.
+
+**Decision:**
+```python
+X_train, X_test, y_train, y_test = train_test_split(X, y_class, test_size=0.2, random_state=42)
+```
+
+**Why `random_state=42` matters more than it looks:** without a fixed seed, every rerun produces a
+different train/test split, and a different split means different data underlies each model's
+score. Fixing the seed here is what lets the Day 4 decision tree reuse the *identical* split — that's
+the difference between "these two models were compared fairly" and "these two models happened to
+see different data."
+
+**Why `classification_report`/`confusion_matrix` instead of computing accuracy by hand:** unlike
+Week 1's mean/median (simple enough to hand-verify), precision/recall/F1 involve enough moving
+parts that going straight to the library's tested implementation is the right call, not a shortcut.
+
+</details>
+
+<details>
+<summary><b>Day 4 — Capping tree depth on purpose</b></summary>
+<br>
+
+**Solving for:** a second model, non-linear this time, on the same split.
+
+**Decision:**
+```python
+tree_model = DecisionTreeClassifier(max_depth=5, random_state=42)
+tree_model.fit(X_train, y_train)
+```
+
+**Why `max_depth=5` instead of leaving it unbounded:** an unconstrained decision tree can keep
+splitting until it perfectly memorizes the training data — including its noise — which looks great
+on training accuracy and fails on anything new. Capping the depth is a deliberate trade: giving up
+some ability to fit the training data exactly, in exchange for a model more likely to generalize.
+This is the same bias-variance trade-off Day 1's simple 3-feature linear model made implicitly, made
+explicit here as a tunable number.
+
+</details>
+
+<details>
+<summary><b>Day 5 — Rewriting the report in plain language</b></summary>
+<br>
+
+**Solving for:** turning four days of metrics into a verdict — which model actually wins, and why.
+
+**First pass:** the original write-up leaned on dense, formal-sounding phrasing —
+"empirical evaluation matrix," "structural engineering compromise regarding the bias-variance
+spectrum" — technically-flavored language that didn't actually match how I'd explain any of this
+out loud.
+
+**Decision:** rewrote it in the same plain, first-person voice as every other entry in this log.
+The substance didn't change — the Decision Tree still wins, for the same structural reason (the
+real relationship isn't linear) — but the test for whether a decision log entry is actually mine is
+whether I could say it out loud without the notebook open. The first draft failed that test; this
+one is meant to pass it.
+
+</details>
+
+<br>
+
+## What's next
+
+Week 4 of an 8-week AI/ML internship track, following
+[`student-management-system`](https://github.com/HamzaButt22/student-management-system) (Weeks
+1–2) and [`eda-data-pipeline`](https://github.com/HamzaButt22/eda-data-pipeline) (Week 3). A
+full-stack capstone is next; all four will link back to a hub repository once it's built the same
+way this one was.

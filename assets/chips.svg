@@ -1,0 +1,52 @@
+<svg width="760" height="56" viewBox="0 0 760 56" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="chipFillMl" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop class="fillTop" offset="0%"/>
+      <stop class="fillBottom" offset="100%"/>
+    </linearGradient>
+    <linearGradient id="chipStrokeMl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop class="strokeStart" offset="0%"/>
+      <stop class="strokeEnd" offset="100%"/>
+    </linearGradient>
+    <style>
+      .fillTop    { stop-color: #ffffff; stop-opacity: 0.10; }
+      .fillBottom { stop-color: #ffffff; stop-opacity: 0.03; }
+      .strokeStart{ stop-color: #ffffff; stop-opacity: 0.40; }
+      .strokeEnd  { stop-color: #ffffff; stop-opacity: 0.08; }
+      .chipText   { fill: #e8e2d8; }
+
+      @media (prefers-color-scheme: light) {
+        .fillTop    { stop-color: #000000; stop-opacity: 0.055; }
+        .fillBottom { stop-color: #000000; stop-opacity: 0.02; }
+        .strokeStart{ stop-color: #000000; stop-opacity: 0.28; }
+        .strokeEnd  { stop-color: #000000; stop-opacity: 0.08; }
+        .chipText   { fill: #2b2b2b; }
+      }
+    </style>
+  </defs>
+
+  <!-- chip: Python -->
+  <rect x="8" y="10" width="100" height="36" rx="18" fill="url(#chipFillMl)" stroke="url(#chipStrokeMl)" stroke-width="1"/>
+  <circle cx="30" cy="28" r="4" fill="#e0566b"/>
+  <text class="chipText" x="44" y="32" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Python</text>
+
+  <!-- chip: scikit-learn -->
+  <rect x="120" y="10" width="146" height="36" rx="18" fill="url(#chipFillMl)" stroke="url(#chipStrokeMl)" stroke-width="1"/>
+  <circle cx="142" cy="28" r="4" fill="#4fb3d9"/>
+  <text class="chipText" x="156" y="32" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">scikit-learn</text>
+
+  <!-- chip: Logistic Regression -->
+  <rect x="278" y="10" width="196" height="36" rx="18" fill="url(#chipFillMl)" stroke="url(#chipStrokeMl)" stroke-width="1"/>
+  <circle cx="300" cy="28" r="4" fill="#8f5fe0"/>
+  <text class="chipText" x="314" y="32" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Logistic Regression</text>
+
+  <!-- chip: Decision Tree -->
+  <rect x="486" y="10" width="158" height="36" rx="18" fill="url(#chipFillMl)" stroke="url(#chipStrokeMl)" stroke-width="1"/>
+  <circle cx="508" cy="28" r="4" fill="#5fd98e"/>
+  <text class="chipText" x="522" y="32" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Decision Tree</text>
+
+  <!-- chip: Model Evaluation -->
+  <rect x="656" y="10" width="96" height="36" rx="18" fill="url(#chipFillMl)" stroke="url(#chipStrokeMl)" stroke-width="1"/>
+  <circle cx="678" cy="28" r="4" fill="#c9c0b3"/>
+  <text class="chipText" x="692" y="32" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Eval</text>
+</svg>
