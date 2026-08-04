@@ -8,6 +8,7 @@ A predictive machine learning repository exploring classical supervised learning
    - [Day 2 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/55992f5c6d5654b2d122c8ace781bbc8a9da5453/model_comparison.ipynb) — Engineered binary classification label vectors and trained Logistic Regression log-odds models.
    - [Day 3 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/103494a09269f51f1e1997d59ea718934e0615b3/model_comparison.ipynb) — Built cross-validation partitioning routines and compiled standard classification performance metrics.
    - [Day 4 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/d9f6aaae43d31e70100c349e5a06e08986901f37/model_comparison.ipynb) — Trained a non-linear Decision Tree classifier to compare performance metrics against the linear logistic baseline.
+   - [Day 5 Code Version](https://github.com/HamzaButt22/classical-ml-comparison/blob/f6c8e510db27ae756b45d3fcbe45cb9c04f23b94/model_comparison.ipynb) — Consolidated structural machine learning metrics, authored comprehensive model tradeoff notes, and finalized repository deployment.
 
 
 ---
@@ -58,3 +59,46 @@ A predictive machine learning repository exploring classical supervised learning
 - Implemented explicit hyperparameter pruning by enforcing a strict constraint parameter (`max_depth=5`) to limit node splitting depth.
 - Fitted the tree logic model on historical training vectors and extracted prediction targets on hidden test subsets via `.predict()`.
 - Evaluated non-linear diagnostic scores side-by-side against the initial Day 2 linear baseline via `classification_report()`.
+
+### Day 5 Milestone
+- Compiled the comprehensive core supervised learning model performance evaluation report.
+- Documented architectural tradeoffs analyzing algorithmic bias, variance, and high-dimensional limits.
+- Validated code architectures, verified markdown summaries, and executed final repository deployment steps.
+
+#### Features Built Day 5
+- Formulated an enterprise-grade supervised learning report isolating primary performance multipliers.
+- Authored machine learning tradeoff matrices evaluating linear decision boundaries against non-linear node flows.
+- Consolidated structural codebase parameters to ensure project environment reproducibility.
+
+---
+
+## 📈 Supervised Machine Learning Evaluation Report
+
+### 📌 Algorithmic Core Findings & Tradeoffs
+1. **Logistic Regression Blueprint:** This architecture is exceptionally fast to train and offers clear generalizability due to its simple structural parameters. However, it displays a higher risk of underfitting (high bias) on complex datasets because it forces a strict, rigid linear decision boundary line across data columns.
+2. **Decision Tree Blueprint:** This approach captures complex, non-linear feature split criteria and geometric data shapes smoothly. It achieves higher baseline testing accuracy and precision by parsing features into hierarchical multi-tier flowchart node selections. However, it carries a high risk of variance overfitting if parameters like `max_depth` are left unconstrained.
+3. **The Value Multipliers:** Across both pipelines, the spatial feature layout attributes `Rooms` and `Bathroom` consistently stood out as the absolute strongest operational predictors for property value tracking and metric target group classifications.
+
+---
+
+## 📐 Enterprise Model Architecture Scale Decisions
+
+### 1. Strategic Linear Framework vs. Tree-Based Non-Linear Routing
+Linear approaches focus entirely on processing weighted aggregations down continuous mathematical functions. While optimal for clean, standard distributions, they break down when variables display complex interactions (e.g., land size scaling prices exponentially only within specific target distances). Non-linear Tree architectures bypass these rigid constraints by setting up localized conditional boundaries, allowing the algorithm to split groups cleanly across non-linear variations.
+
+### 2. Implementation of Architectural Regularization
+To ensure the Decision Tree generalized cleanly to unseen validation data rather than memorizing the training subset patterns, structural hyperparameter regularization was enforced. By bounding the split system with a explicit depth ceiling (`max_depth=5`), the model is blocked from generating hyper-specific, micro-node branches. This drops high-variance noise, keeps the tree footprint lean, and prevents classic model overfitting.
+
+---
+
+## How to Run the Script
+1. Ensure Python 3 or Anaconda is installed on your workstation.
+2. Ensure you have the required dependency packages installed inside your active environment:
+   ```bash
+   pip install numpy pandas scikit-learn
+   ```
+3. Open your terminal in this directory.
+4. Launch the project notebook workspace:
+   ```bash
+   jupyter notebook model_comparison.ipynb
+   ```
